@@ -1,0 +1,3 @@
+rtl8125: the driver for Realtek's RTL8125, a 2.5 Gb/s network card.
+
+It's part of BFOS, and buildsys builds it: https://github.com/bonafide-osdev/buildsys
